@@ -30,9 +30,12 @@
     "@ton-community/func-js": "^0.9.1",
     "@ton/core": "^0.61.0",
     "@ton/crypto": "^3.3.0",
-    "@ton/sandbox": "^0.41.0",
+    "@ton/retracer-core": "^0.8.0",
+    "@ton/sandbox": "^0.44.0",
+    "@ton/tasm": "0.6.2",
     "@ton/test-utils": "^0.7.0",
     "@ton/tolk-js": "^1.1.0",
+    "@ton/ton": "^15.3.1",
     "@truecarry/tlb-abi": "^0.2.0",
     "allotment": "^1.20.4",
     "buffer": "^6.0.3",
@@ -45,9 +48,7 @@
     "react-helmet-async": "^2.0.5",
     "react-icons": "^5.5.0",
     "react-markdown": "^10.1.0",
-    "ton-assembly": "0.6.1",
-    "ton-source-map": "^0.2.2",
-    "txtracer-core": "^0.5.0"
+    "ton-source-map": "^0.2.2"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.9",
@@ -61,7 +62,7 @@
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
     "@vitejs/plugin-react": "^4.4.1",
-    "@vitest/ui": "^3.1.3",
+    "@vitest/ui": "^4.1.8",
     "astro": "^6.4.2",
     "eslint": "^9.25.0",
     "eslint-config-prettier": "^10.1.5",
@@ -93,7 +94,11 @@
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.30.1",
     "vite": "^6.4.2",
-    "vitest": "^3.1.3"
+    "vitest": "^4.1.8"
+  },
+  "resolutions": {
+    "astro/esbuild": "npm:^0.28.1",
+    "vite/esbuild": "npm:^0.28.1"
   },
   "packageManager": "yarn@4.12.0+sha512.f45ab632439a67f8bc759bf32ead036a1f413287b9042726b7cc4818b7b49e14e9423ba49b18f9e06ea4941c1ad062385b1d8760a8d5091a1a31e5f6219afca8",
   "prettier": {
